@@ -1,0 +1,19 @@
+# Virtual Environments
+venv/
+env/
+.env
+
+# Python Cache
+__pycache__/
+*.pyc
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+# Note: We are NOT ignoring *.ipynb because you want to upload your code!
+
+# Optional: Ignore generated maps and plots if you don't want them in the repo
+hotspot_map.html
+*.png
+
+# Optional: Ignore data files if they are too large (GitHub limit is 100MB)
+# *.csv
